@@ -1,0 +1,31 @@
+# Sample item — "Elara the Woodland Spirit" (adult doll)
+
+title: "Elara the Woodland Spirit"
+slug: "elara-woodland-spirit"
+type: doll
+category: adult
+materials: [linen, mohair, glass beads, dried moss, copper wire]
+techniques: [hand-stitched, needle-sculpted face, wired poseable arms, bead embroidery]
+height_cm: 48
+price: 350
+sold: true
+featured: true
+tags: [woodland, spirit, art-doll, collector, nature, forest]
+images:
+  - src: /images/dolls/elara-1.jpg
+    alt: "Elara the Woodland Spirit art doll standing among moss and ferns"
+  - src: /images/dolls/elara-2.jpg
+    alt: "Close-up of Elara's needle-sculpted face with glass bead eyes"
+  - src: /images/dolls/elara-3.jpg
+    alt: "Detail of Elara's moss-adorned dress and copper wire crown"
+  - src: /images/dolls/elara-4.jpg
+    alt: "Elara's poseable hands wrapped around an acorn"
+description: >
+  Elara is a collector's art doll inspired by the quiet magic of ancient woodlands.
+  Her face is needle-sculpted with painstaking detail, featuring hand-painted
+  glass bead eyes that catch the light. Her dress is made from naturally dyed
+  linen, adorned with preserved moss and tiny copper embellishments. Her arms
+  are wired for gentle posing. Elara is the guardian of forgotten forest
+  stories — and now she can guard your home, too.
+care_instructions: "Display piece only. Keep in a dust-free cabinet. Avoid humidity. Do not handle the moss adornments."
+status: sold

@@ -1,0 +1,17 @@
+# Sample story — "Moonlight Lullaby"
+
+title: "Moonlight Lullaby"
+slug: "moonlight-lullaby"
+type: story
+age_range: [2, 5]
+published_date: "2024-06-01"
+featured: true
+tags: [bedtime, moon, lullaby, calm, nature]
+hero_image: /images/stories/moonlight-hero.jpg
+thumbnail: /images/stories/moonlight-thumb.jpg
+summary: >
+  As the moon rises over a sleepy meadow, woodland creatures gather to hum
+  a gentle lullaby. This soothing story, filled with twinkling stars and
+  soft watercolor scenes, will help little ones drift off to dreamland.
+content_mdx: stories/moonlight-lullaby.mdx
+status: published

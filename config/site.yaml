@@ -1,0 +1,59 @@
+# Ana's Compendium — Site Configuration
+# This file drives all site-wide settings: navigation, homepage layout, SEO, and artist info.
+# Every value here is referenced by components — no hardcoded content in the app.
+
+site:
+  name: "Ana's Compendium"
+  tagline: "Handmade tales & treasures"
+  description: >
+    A warm collection of original children's stories, handcrafted art dolls,
+    and crocheted creations — each piece made with love by Ana.
+
+artist:
+  name: "Ana Beltrán"
+  bio: >
+    Ana is a storyteller and fiber artist who believes in the magic of handmade things.
+    Every doll, every stitch, and every tale carries a little piece of her heart.
+    When she's not writing or crafting, she's wandering through forests,
+    sketching mushrooms, and dreaming up new characters.
+  photo: /images/site/ana-portrait.jpg
+  contact_email: "ana@example.com"
+  social:
+    instagram: "@anas_compendium"
+    etsy: "anascompendium"
+    ravelry: "anas-compendium"
+
+navigation:
+  main:
+    - label: "Stories"
+      href: /stories
+    - label: "Dolls"
+      href: /dolls
+    - label: "Crochet"
+      href: /crochet
+    - label: "About"
+      href: /about
+
+homepage:
+  hero_type: featured_grid
+  hero_image: /images/site/hero-banner.jpg
+  sections:
+    - type: featured_items
+      title: "Featured Works"
+      count: 6
+    - type: recent_stories
+      title: "Latest Stories"
+      count: 3
+    - type: artist_note
+      text: >
+        Welcome to my little corner of the internet — a place where stories come alive
+        and stitches become treasures. Everything you see here is made with love,
+        patience, and a deep appreciation for the handmade. I hope you feel at home.
+
+seo:
+  default_title: "Ana's Compendium"
+  title_template: "%s — Ana's Compendium"
+  default_description: >
+    A warm collection of original children's stories, handcrafted art dolls,
+    and crocheted creations by Ana.
+  og_image: /images/site/og-default.jpg

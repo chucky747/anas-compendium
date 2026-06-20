@@ -1,0 +1,34 @@
+/* ── Admin Panel Theme ────────────────────────────── */
+/*
+ * WordPress-inspired professional admin theme.
+ * Dark charcoal sidebar, blue accent, clean white-on-gray content.
+ * COMPLETELY separate from the warm/artisanal public site theme.
+ * No shared CSS variables — admin uses only --admin-* prefix.
+ */
+:root {
+  /* Sidebar */
+  --admin-sidebar-bg: #1d2327;
+  --admin-sidebar-text: #e4e4e7;
+  --admin-sidebar-active: #2271b1;
+  --admin-sidebar-hover: rgba(255, 255, 255, 0.08);
+
+  /* Accent — WordPress blue */
+  --admin-accent: #2271b1;
+  --admin-accent-hover: #135e96;
+
+  /* Typography */
+  --admin-heading: #000000;
+  --admin-text: #1d2327;
+  --admin-text-secondary: #646970;
+
+  /* Surfaces */
+  --admin-bg: #f0f0f1;
+  --admin-bg-alt: #f6f7f7;
+  --admin-card: #ffffff;
+  --admin-border: #c3c4c7;
+
+  /* Status */
+  --admin-danger: #d63638;
+  --admin-danger-hover: #b32d2e;
+  --admin-success: #00a32a;
+}

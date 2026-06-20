@@ -1,0 +1,28 @@
+# Sample item — "Sage Green Lace Shawl" (crochet)
+
+title: "Sage Green Lace Shawl"
+slug: "sage-green-lace-shawl"
+type: crochet
+category: wearable
+materials: [merino wool, 4-ply]
+techniques: [filet crochet, shell stitch border, picot edging]
+dimensions: "180cm × 60cm"
+price: 85
+sold: false
+featured: true
+tags: [lace, shawl, wearable, merino, sage, elegant]
+images:
+  - src: /images/crochet/sage-shawl-1.jpg
+    alt: "Sage green lace shawl draped over a wooden chair in soft afternoon light"
+  - src: /images/crochet/sage-shawl-2.jpg
+    alt: "Close-up of shell stitch border and picot edging detail"
+  - src: /images/crochet/sage-shawl-3.jpg
+    alt: "Shawl worn as a wrap with the lace pattern shown against natural linen"
+description: >
+  A delicate lace shawl crocheted in the softest merino wool, in a muted sage
+  green that evokes quiet forest mornings. The body features an open filet
+  crochet pattern, bordered with a flowing shell stitch and finished with a
+  picot edging. Lightweight enough for spring evenings yet warm enough for
+  autumn gatherings. Each shawl takes over forty hours to complete.
+care_instructions: "Hand wash cold with wool-safe detergent. Lay flat to dry. Store folded, not hung."
+status: published

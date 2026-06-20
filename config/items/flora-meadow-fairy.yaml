@@ -1,0 +1,29 @@
+# Sample item — "Flora the Meadow Fairy" (children's doll)
+
+title: "Flora the Meadow Fairy"
+slug: "flora-meadow-fairy"
+type: doll
+category: children
+materials: [cotton, wool felt, embroidery thread, silk ribbon]
+techniques: [hand-stitched, needle-felted face, embroidered details]
+height_cm: 35
+price: 120
+sold: false
+featured: true
+tags: [fairy, meadow, children, floral, whimsical]
+images:
+  - src: /images/dolls/flora-1.jpg
+    alt: "Front view of Flora fairy doll with flower crown and silk ribbon details"
+  - src: /images/dolls/flora-2.jpg
+    alt: "Detail of Flora's embroidered face and felt wings with meadow flowers"
+  - src: /images/dolls/flora-3.jpg
+    alt: "Flora sitting among wildflowers in a meadow setting"
+description: >
+  Flora is a one-of-a-kind meadow fairy doll, hand-stitched from soft cotton
+  with needle-felted facial features and delicate embroidered details. Her
+  dress is adorned with silk ribbon and tiny embroidered wildflowers. Her wings
+  are made from layered wool felt, and her flower crown is stitched with
+  miniature blossoms. Flora comes with a small story card sharing her meadow
+  tale.
+care_instructions: "Spot clean only with a damp cloth. Keep away from direct sunlight. Handle with gentle hands."
+status: published

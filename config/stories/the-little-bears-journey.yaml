@@ -1,0 +1,17 @@
+# Sample story — "The Little Bear's Journey"
+
+title: "The Little Bear's Journey"
+slug: "the-little-bears-journey"
+type: story
+age_range: [3, 7]
+published_date: "2024-03-15"
+featured: true
+tags: [animals, adventure, friendship, forest]
+hero_image: /images/stories/little-bear-hero.jpg
+thumbnail: /images/stories/little-bear-thumb.jpg
+summary: >
+  A gentle tale about a small bear who discovers the joy of helping friends
+  in the forest. With soft illustrations and a tender message about kindness,
+  this story is perfect for quiet bedtime reading.
+content_mdx: stories/the-little-bears-journey.mdx
+status: published
